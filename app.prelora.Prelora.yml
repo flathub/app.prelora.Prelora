@@ -23,12 +23,12 @@ modules:
       - type: archive
         only-arches:
           - x86_64
-        url: https://prelora.app/downloads/v0.7.0/prelora-desktop-v0.7.0-x86_64.tar.gz
-        sha256: "d8bbb6d3bccc3b9d732fc39579f80d34be69640d860eaec8917aba232db55eac"
+        url: https://prelora.app/downloads/v0.8.0/prelora-desktop-v0.8.0-x86_64.tar.gz
+        sha256: "faf970f46b8cb88cbb62bfc470ec1ffbd343634438056228c9aaf81d972f3677"
         strip-components: 0
       - type: archive
         only-arches:
           - aarch64
-        url: https://prelora.app/downloads/v0.7.0/prelora-desktop-v0.7.0-aarch64.tar.gz
-        sha256: "5098092f9028fcea8ec96040bae3f75376e8bf76c43487f6607d434de70302ee"
+        url: https://prelora.app/downloads/v0.8.0/prelora-desktop-v0.8.0-aarch64.tar.gz
+        sha256: "8fd486c3e634c5b1e14124da57e4fb85eac2022cacd516a6def7e2dca00f1dea"
         strip-components: 0
